@@ -1,0 +1,18 @@
+
+TASK: Compress the following THOUGHT PROCESS. This is a high-difficulty task requiring careful consideration and strict adherence to all constraints.
+STRICT LIMIT: Your summary MUST be around {word_limit} words. This is a non-negotiable hard limit.
+COMPRESS STRATEGY:
+
+VERIFICATION: After your summary, report the exact word count.
+
+QUESTION:
+{question}
+
+THOUGHT PROCESS:
+{answer}
+
+Format your response EXACTLY like this:
+[The compressed thought process]
+ANSWER: 
+\boxed{{[The final numerical or short answer]}}
+Words: [Number of words in your summary]

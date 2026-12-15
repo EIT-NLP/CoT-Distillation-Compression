@@ -1,0 +1,29 @@
+{
+  "task": "aime24",
+  "task_config": {
+    "handler": "aime",
+    "dataset_path": "AI-MO/aimo-validation-aime",
+    "dataset_split": "train",
+    "question_key": "problem",
+    "answer_key": "answer",
+    "templating_parameters": {
+      "template": "Solve the following math problem efficiently and clearly.  The last line of your response should be of the following format: 'Therefore, the final answer is: $\\boxed{{ANSWER}}$. I hope it is correct' (without quotes) where ANSWER is just the final number or expression that solves the problem. Think step by step before answering.\n{prompt}"
+    },
+    "preprocess_config": {
+      "url": "2024"
+    }
+  },
+  "system_prompt": "You are a helpful reasoning assistant. Please reason step by step. After your reasoning, provide a clear and final answer.",
+  "temperature": 0.7,
+  "top_p": 1.0,
+  "seed": 42,
+  "n": 1,
+  "max_tokens": 15000,
+  "batch_size": 64,
+  "engine": {
+    "tensor_parallel_size": 1,
+    "dtype": "bfloat16",
+    "max_model_len": 32768,
+    "gpu_memory_utilization": 0.9
+  }
+}

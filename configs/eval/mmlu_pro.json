@@ -1,0 +1,27 @@
+{
+  "task": "mmlu_pro",
+  "task_config": {
+    "handler": "mmlu_pro",
+    "dataset_path": "TIGER-Lab/MMLU-Pro",
+    "dataset_subset": "default",
+    "dataset_split": "test",
+    "question_key": "question",
+    "answer_key": "answer",
+    "templating_parameters": {
+      "template": "Return your final response within \\boxed{{}} and only include the letter choice (A through J) as your final response. Think step by step before answering.\n{prompt}"
+    }
+  },
+  "system_prompt": "You are a helpful reasoning assistant. Please reason step by step. After your reasoning, provide a clear and final answer.",
+  "temperature": 0.7,
+  "top_p": 1.0,
+  "seed": 42,
+  "n": 1,
+  "max_tokens": 8192,
+  "batch_size": 64,
+  "engine": {
+    "tensor_parallel_size": 1,
+    "dtype": "bfloat16",
+    "max_model_len": 32768,
+    "gpu_memory_utilization": 0.9
+  }
+}

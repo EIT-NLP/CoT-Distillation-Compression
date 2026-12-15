@@ -1,0 +1,10 @@
+include README.md LICENSE THIRD_PARTY_NOTICES.md CITATION.bib CITATION.cff CHANGELOG.md
+include README_zh.md CONTRIBUTING.md Makefile .env.example .gitignore
+recursive-include cotcompress/summary/prompts *.txt
+recursive-include configs *.yaml *.json *.txt
+recursive-include docs *.md *.txt *.json *.pdf
+recursive-include examples *.jsonl *.py
+recursive-include scripts *.py *.sh
+recursive-include assets *.png *.svg
+prune configs/historical
+exclude scripts/check_original_preservation.py
