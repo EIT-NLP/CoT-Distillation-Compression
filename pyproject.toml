@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cot-distillation-compression"
+version = "0.1.0"
+description = "Research tools for compressing chain-of-thought supervision with extraction and rewriting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+authors = [{name = "CoT-Distillation-Compression contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+prune = ["tqdm","torch>=2.5,<3", "transformers>=4.51,<5", "accelerate>=1,<2", "sentencepiece>=0.2", "numpy>=1.26,<3"]
+rewrite = ["openai>=1.90,<3", "google-generativeai", "transformers>=4.51,<5"]
+dev = ["numpy", "tqdm", "pytest>=8,<9", "build>=1,<2", "PyYAML>=6,<7"]
+
+[project.scripts]
+cot-compress = "cotcompress.cli:main"
+
+[project.urls]
+Repository = "https://github.com/EIT-NLP/CoT-Distillation-Compression"
+Paper = "https://aclanthology.org/2026.emnlp-main.1543/"
+
+[tool.setuptools.packages.find]
+include = ["cotcompress", "cotcompress.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+"cotcompress.summary" = ["prompts/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

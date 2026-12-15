@@ -1,0 +1,63 @@
+model_name_or_path: meta-llama/Llama-3.1-8B-Instruct
+stage: sft
+do_train: true
+do_eval: true
+finetuning_type: lora
+flash_attn: fa2
+deepspeed:
+  train_batch_size: auto
+  train_micro_batch_size_per_gpu: auto
+  gradient_accumulation_steps: auto
+  gradient_clipping: auto
+  zero_allow_untested_optimizer: true
+  fp16:
+    enabled: auto
+    loss_scale: 0
+    loss_scale_window: 1000
+    initial_scale_power: 16
+    hysteresis: 2
+    min_loss_scale: 1
+  bf16:
+    enabled: auto
+  zero_optimization:
+    stage: 2
+    allgather_partitions: true
+    allgather_bucket_size: 500000000.0
+    overlap_comm: false
+    reduce_scatter: true
+    reduce_bucket_size: 500000000.0
+    contiguous_gradients: true
+    round_robin_gradients: true
+lora_rank: 16
+lora_alpha: 32
+lora_dropout: 0.05
+lora_target: q_proj,v_proj,k_proj,o_proj,gate_proj,up_proj,down_proj
+dataset: cot_train
+dataset_dir: data
+template: llama3
+cutoff_len: 16384
+train_on_prompt: false
+overwrite_cache: false
+preprocessing_num_workers: 16
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 32
+per_device_eval_batch_size: 1
+num_train_epochs: 4
+learning_rate: 1.0e-05
+lr_scheduler_type: cosine
+warmup_ratio: 0.05
+bf16: true
+ddp_timeout: 180000000
+gradient_checkpointing: true
+weight_decay: 0.0
+output_dir: outputs/limo-llama
+logging_steps: 2
+save_strategy: epoch
+plot_loss: true
+save_total_limit: 6
+val_size: 0.05
+eval_strategy: epoch
+load_best_model_at_end: true
+metric_for_best_model: eval_loss
+greater_is_better: false
+seed: 42

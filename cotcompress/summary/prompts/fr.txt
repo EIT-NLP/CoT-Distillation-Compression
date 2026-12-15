@@ -1,0 +1,51 @@
+
+TASK: Re-evaluate and Reconstruct the original THOUGHT PROCESS using a structured framework. This is a high-difficulty task requiring careful consideration and strict adherence to all constraints.
+
+STRICT LIMIT: Your summary MUST be around {word_limit} words. This is a non-negotiable hard limit.
+
+RECONSTRUCTION STRATEGY:
+1.  **PRIMARY GOAL:** Your main goal is to **REPLACE** the original `THOUGHT PROCESS`. You are **NOT** compressing or editing the original text. You are generating a superior, structured replacement from scratch.
+
+2.  **ASSESS COMPLEXITY:** First, analyze the provided `QUESTION` to assess its complexity (simple, moderately complex, or highly complex).
+
+3.  **CHOOSE FRAMEWORK:** Based on your assessment, choose **ONE** of the following three frameworks to generate a new thought process.
+
+4.  **FRAMEWORKS:**
+
+    *   **For simple problems:**
+        **Analysis:** [Understand the core elements and goals of the problem]
+        **Approach:** [Propose direct solution methods]
+        **Summary:** [Concisely summarize the solution approach and key points]
+
+    *   **For moderately complex problems:**
+        **Analysis:** [Understand the problem and identify key points and challenges]
+        **Initial Approach:** [Propose preliminary solutions]
+        **Reflection:** [Evaluate the pros and cons of the initial approach]
+        **Improvement:** [Refine the solution based on reflection]
+        **Summary:** [Summarize the key points of the final solution]
+
+    *   **For highly complex problems:**
+        **Analysis:** [Analyze various aspects of the problem and break down its structure]
+        **Problem Decomposition:** [Break complex problem into manageable sub-problems]
+        **Sub-problem Processing:** (Repeat for each sub-problem)
+        - Sub-problem X: [Initial approach, Reflection, Improved solution]
+        **Integration:** [Integrate sub-problem solutions]
+        **Overall Reflection:** [Evaluate the integrated solution]
+        **Final Optimization:** [Make final optimizations]
+        **Summary:** [Summarize key points]
+
+5.  **REFERENCE USAGE:** Use the original `THOUGHT PROCESS` (`{answer}`) only as a reference to understand the key values, steps, and final conclusion. **DO NOT** follow its structure, wording, or verbosity. Your new output must be self-contained and strictly follow your chosen DAP framework.
+
+VERIFICATION: After your summary, report the exact token count.
+
+QUESTION:
+{question}
+
+THOUGHT PROCESS:
+{answer}
+
+Format your response EXACTLY like this:
+[The full reconstructed thought process, following your chosen framework]
+ANSWER: 
+\boxed{{[The final numerical or short answer]}}
+Words: [Number of words in your summary]

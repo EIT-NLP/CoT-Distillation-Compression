@@ -1,0 +1,146 @@
+[
+  {
+    "file": "summary_prompt-line-2.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 2,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "3fefac3452d469fe077d4f1ffe9ef29989d7c7e34cfec51ee5438f4ba40b0088"
+  },
+  {
+    "file": "summary_prompt-line-23.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 23,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "f3fcc48d4fe89d81e20b2516c12ccbd57098ba1d461919343abba99eb21cca8f"
+  },
+  {
+    "file": "summary_prompt-line-46.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 46,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "685a5dfeab038a80e1ce866a01ac071be4a75f0a193910b0de1029e0246a0f47"
+  },
+  {
+    "file": "summary_prompt-line-71.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 71,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "9c0e9df73b57b2b70c026cc8de0ed28483a1fb5173391ff238cc2887a8207bd0"
+  },
+  {
+    "file": "summary_prompt-line-103.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 103,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "d6678759ac2cae0aeaed5c5e5091c1c468325a0d988edbfb55ebc677027311a7"
+  },
+  {
+    "file": "summary_prompt-line-125.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 125,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "7909f27c51998c9e49bd813e6dbdddb70918a6a522e21ad1580eacd33ce797da"
+  },
+  {
+    "file": "summary_prompt-line-157.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 157,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "c3cd365c732045a044b95aede6104b42fefb90e46404b3141db63ac90d7edfa9"
+  },
+  {
+    "file": "summary_prompt-line-181.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 181,
+    "variable": [
+      "a"
+    ],
+    "template_sha256": "11d7f07463db1e359b06b43b767bc55681986a09a93dc99fa939c71324ae2052"
+  },
+  {
+    "file": "summary_prompt-line-234.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 234,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "327b442e67b6946f7697b35336b074284a98b9debee0595766de2f7b8e0a7314"
+  },
+  {
+    "file": "summary_prompt-line-255.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 255,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "6b31d8d55ad6b9654161d9cb97a56dc88ffa8a2305b3eb7f96fd0984ceaf9777"
+  },
+  {
+    "file": "summary_prompt-line-282.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 282,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "fbc72263b0c135b329e3acf53bc196959df098f8d612856c66278df1a3bca3b9"
+  },
+  {
+    "file": "summary_prompt-line-315.txt",
+    "source": "summary/summary_prompt.py",
+    "line": 315,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "0e43628eaf53b8127ea7ba829a75ab71b5d2933f46bda8fd49a53b000cfe3e65"
+  },
+  {
+    "file": "summary_for_short-line-444.txt",
+    "source": "summary/summary_for_short.py",
+    "line": 444,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "8bc84648810fb51f31b88856d7557f3fe1c6d70edd0d373f0d20ebaebbd8fabc"
+  },
+  {
+    "file": "summary_for_long-line-472.txt",
+    "source": "summary/summary_for_long.py",
+    "line": 472,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "301910e1d2365b9df9a25e7a6346cc3631e1c63e8fc14bcc6b5e5aaaa5ca87e9"
+  },
+  {
+    "file": "summary_for_short_free-line-569.txt",
+    "source": "summary/summary_for_short_free.py",
+    "line": 569,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "212e685bbcc975d87dca57f5906faf2542ee6b501fe706db36035d76595ddd11"
+  },
+  {
+    "file": "summary_for_short_gpt-line-26.txt",
+    "source": "summary/summary_for_short_gpt.py",
+    "line": 26,
+    "variable": [
+      "PROMPT_TEMPLATE"
+    ],
+    "template_sha256": "9ec3276d25c3e87f20f8af9d7f81a07170515711a5959d0eaccd5fab48c239d4"
+  }
+]

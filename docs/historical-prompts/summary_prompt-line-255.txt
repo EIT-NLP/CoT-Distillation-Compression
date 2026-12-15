@@ -1,0 +1,24 @@
+
+TASK: Prune the following THOUGHT PROCESS. This is a high-difficulty task requiring careful consideration and strict adherence to all constraints.
+STRICT LIMIT: 
+   - Analyze the question to find the minimum token BUDGET needed to generate a complete and accurate response. 
+   - Compress the THOUGHT PROCESS to less than the BUDGET. This is a non-negotiable hard limit.
+
+COMPRESS STRATEGY:
+   - For this task, "pruning" means you should only remove redundant tokens.
+   - The goal is to preserve the original structure and sequence of every logical step.
+   - This strategy explicitly forbids rewriting sentences, merging steps, or deleting any part of the reasoning path.
+
+VERIFICATION: After your summary, report the exact word count.
+
+QUESTION:
+{question}
+
+THOUGHT PROCESS:
+{answer}
+
+Format your response EXACTLY like this:
+[The compressed thought process]
+ANSWER: 
+\boxed{{[The final numerical or short answer]}}
+Words: [Number of words in your summary]

@@ -1,0 +1,28 @@
+
+TASK: Compress the following THOUGHT PROCESS. This is a high-difficulty task requiring careful consideration and strict adherence to all constraints.
+STRICT LIMIT:
+   ### Phase 1: Internal Estimation (Do this in your mind)
+   1. First, carefully read the entire THOUGHT PROCESS.
+   2. Then, mentally apply the rules from the COMPRESS STRATEGY below.
+   3. Estimate the final word count that would result from this pruning process. Let's call this your "Self-Determined Budget".
+
+   ### Phase 2: Execution
+   1. Now, perform the actual pruning according to the COMPRESS STRATEGY.
+   2. Your final output's word count MUST be close to the "Self-Determined Budget" you estimated in Phase 1.
+
+COMPRESS STRATEGY:
+   - Retain the key info needed to solve the question and do not add additional info that is not included in the orgin.
+
+VERIFICATION: After your summary, report the exact word count.
+
+QUESTION:
+{question}
+
+THOUGHT PROCESS:
+{answer}
+
+Format your response EXACTLY like this:
+[The compressed thought process]
+ANSWER: 
+\boxed{{[The final numerical or short answer]}}
+Words: [Number of words in your summary]

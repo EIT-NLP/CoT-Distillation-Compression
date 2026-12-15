@@ -1,12 +1,12 @@
 # Experimental scope and notation
 
-This page summarizes the published study. It is not an executable reproduction guide. The authoritative settings and results are in the [paper](paper.pdf).
+This page summarizes the published study. The authoritative settings and results are in the [paper](paper.pdf). For running the source modules, see the [repository README](../README.md); for the historical/release compatibility boundary, see [reproduction notes](reproduction.md).
 
 ## Compression methods
 
-**Selective pruning** scores the original reasoning trace and removes low-scoring units while retaining the order of the remaining text. The paper compares LLMLingua-2, entropy, and NLL, at token and step granularities. Token-level scores are aggregated over word units for selection (Appendix D.1).
+**Extraction** (*Extraction-based Pruning*, Appendix D.1) scores the original reasoning trace and removes low-scoring units while retaining the order of the remaining text. The paper compares LLMLingua-2, entropy, and NLL, at token and step granularities. Token-level scores are aggregated over word units for selection (Appendix D.1).
 
-**Generative rewriting** uses a model to produce shorter reasoning under one of four structural constraints:
+**Summary** (*Summarization-based Rewriting*, Appendix D.2) uses a model to produce shorter reasoning under one of four structural constraints:
 
 1. **SP — structural preservation:** trim surface redundancy while preserving the original logical sequence.
 2. **SE — structural editing:** edit individual steps while retaining a similar reasoning path.
@@ -39,7 +39,7 @@ The distinction between target compression, achieved compression, and deployment
 
 Some paper figures use the label “Prune Ratio” for displayed compression settings. Use the paper’s retained-fraction definitions and surrounding experimental context when interpreting those axes. Original figure labels have been preserved in this repository.
 
-In the local pruning implementation, `--prune-ratio` instead denotes the **deleted fraction**: `--prune-ratio 0.3` corresponds to nominal retention 0.7. This implementation parameter must not be confused with a target retention ratio. The future software release will document its interface separately.
+Extraction takes the fraction to delete (`--prune-ratio 0.3`). Fixed-budget summary scripts multiply the original word count by the target fraction to keep (0.7 in this example). The two parameters point in opposite directions.
 
 ## Where to find the evidence
 

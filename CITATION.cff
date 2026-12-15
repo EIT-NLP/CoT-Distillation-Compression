@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use these tools in research, please cite the associated paper."
+type: software
+title: "CoT Distillation Compression"
+version: 0.1.0
+date-released: 2026-12-11
+license: MIT
+repository-code: "https://github.com/EIT-NLP/CoT-Distillation-Compression"
+authors:
+  - family-names: Lyu
+    given-names: Siyang
+  - family-names: Chen
+    given-names: Xinghao
+  - family-names: Sun
+    given-names: Zhijing
+  - family-names: Liu
+    given-names: Tong
+  - family-names: Zhu
+    given-names: Dawei
+  - family-names: Shen
+    given-names: Xiaoyu
+preferred-citation:
+  type: conference-paper
+  title: "When Compression Helps and When It Hurts: Condition-Aware Analysis of Chain-of-Thought Distillation"
+  authors:
+    - family-names: Lyu
+      given-names: Siyang
+    - family-names: Chen
+      given-names: Xinghao
+    - family-names: Sun
+      given-names: Zhijing
+    - family-names: Liu
+      given-names: Tong
+    - family-names: Zhu
+      given-names: Dawei
+    - family-names: Shen
+      given-names: Xiaoyu
+  collection-title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  year: 2026
+  start: 35204
+  end: 35231
+  url: "https://aclanthology.org/2026.emnlp-main.1543/"

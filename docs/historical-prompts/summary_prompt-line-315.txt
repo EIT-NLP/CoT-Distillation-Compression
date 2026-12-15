@@ -1,0 +1,20 @@
+
+TASK: Compress the following THOUGHT PROCESS. This is a high-difficulty task requiring careful consideration and strict adherence to all constraints.
+STRICT LIMIT: 
+   - Analyze the question to find the minimum token BUDGET needed to generate a complete and accurate response. 
+   - Compress the THOUGHT PROCESS to less than the BUDGET. This is a non-negotiable hard limit.
+
+COMPRESS STRATEGY:
+   - Remove redundant tokens.
+   - Keep the original logical flow and steps as much as possible, including the thinking process, verification process, and the final answer.
+
+QUESTION:
+{question}
+
+THOUGHT PROCESS:
+{answer}
+
+Format your response EXACTLY like this:
+[Your summary]
+ANSWER: 
+oxed{{...}}

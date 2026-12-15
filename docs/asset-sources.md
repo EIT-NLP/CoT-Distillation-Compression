@@ -14,7 +14,7 @@ Source: Siyang Lyu, Xinghao Chen, Zhijing Sun, Tong Liu, Dawei Zhu, and Xiaoyu S
 
 The PNGs are cropped rasterizations of the original figure regions. Plotted values, original labels, legends, and colors have not been changed. Captions are supplied in the README.
 
-The ACL Anthology identifies materials published in or after 2016 as licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/); see the publication record’s copyright notice. Retain attribution when reusing the paper figures. This statement does not assign a new license to third-party software or future code releases.
+The ACL Anthology identifies materials published in or after 2016 as licensed under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/); see the publication record’s copyright notice. Retain attribution when reusing the paper figures. The software license in this release does not replace the publication/figure terms or third-party software terms.
 
 ## Poster
 
